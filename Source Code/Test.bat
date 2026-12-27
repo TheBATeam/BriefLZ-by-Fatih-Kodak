@@ -2,7 +2,7 @@
 cls
 Set "Path=%Path%;%cd%;%CD%\files"
 
-Title Brieflz DEMO - www.thebateam.org
+Title Brieflz DEMO - https://batch-man.com
 
 Set "File=Demo.blz"
 
